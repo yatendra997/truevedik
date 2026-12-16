@@ -9,7 +9,7 @@ import { BreadcrumbJsonLd, FAQSection, ServiceJsonLd } from '@/components/seo/St
 import { Building2, Factory, House, Search } from 'lucide-react'
 
 export const metadata: Metadata = {
-  title: 'Vastu Guidance for Home & Work | TrueVedik',
+  title: 'Vastu Guidance for Home & Work | TrueVedic',
   description:
     'Discuss your home or workplace layout with a Vastu consultation. Explore traditional ideas alongside comfort, safety, and your practical needs.',
   alternates: {
@@ -79,6 +79,7 @@ function PageHero() {
                 src="https://images.unsplash.com/photo-1600585154340-be6161a56a0c?w=800&q=80"
                 alt="Harmonious Vastu compliant home interior"
                 fill
+                sizes="(max-width: 1024px) 100vw, 42vw"
                 className="object-cover"
               />
               <div

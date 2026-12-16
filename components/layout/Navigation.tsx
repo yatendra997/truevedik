@@ -69,10 +69,10 @@ function SocialBar() {
 }
 
 /* ─── Logo ─────────────────────────────────────────────────── */
-function TrueVedikLogo({ hindi }: { hindi: boolean }) {
+function TrueVedicLogo({ hindi }: { hindi: boolean }) {
   return (
-    <Link href={hindi ? '/hi' : '/'} aria-label={hindi ? 'TrueVedik — मुख्य पृष्ठ' : 'TrueVedik — Home'} className="flex items-center gap-2.5 group">
-      <Image src="/truevedik-golden-lotus-logo.webp" alt="TrueVedik" width={142} height={64} priority className="h-12 w-auto" />
+    <Link href={hindi ? '/hi' : '/'} aria-label={hindi ? 'TrueVedic — मुख्य पृष्ठ' : 'TrueVedic — Home'} className="flex items-center gap-2.5 group">
+      <Image src="/truevedik-golden-lotus-logo.webp" alt="TrueVedic" width={142} height={64} priority className="h-12 w-auto" />
     </Link>
   )
 }
@@ -160,7 +160,7 @@ export function Navigation() {
           className="mx-auto flex items-center justify-between"
           style={{ maxWidth: '1400px', padding: '0 clamp(1rem, 2vw, 2rem)', height: '74px' }}
         >
-          <TrueVedikLogo hindi={hindi} />
+          <TrueVedicLogo hindi={hindi} />
 
           {/* Desktop Nav */}
           <nav aria-label="Primary navigation" className="hidden xl:flex items-center gap-1">
@@ -188,6 +188,8 @@ export function Navigation() {
               href={SOCIAL_LINKS.whatsapp}
               target="_blank"
               rel="noopener noreferrer"
+              aria-label={hindi ? 'WhatsApp पर बात करें' : 'Chat with us on WhatsApp'}
+              title={hindi ? 'WhatsApp पर बात करें' : 'Chat with us on WhatsApp'}
               className="flex items-center gap-2 rounded-full border border-[#176B45]/20 bg-[#F1F7F2] px-3 py-2 font-semibold transition-colors hover:bg-[#E6F1E9]"
               style={{
                 fontFamily: 'var(--font-body), system-ui, sans-serif',
@@ -226,6 +228,7 @@ export function Navigation() {
               target="_blank"
               rel="noopener noreferrer"
               aria-label={hindi ? 'WhatsApp पर संदेश भेजें' : 'Chat with us on WhatsApp'}
+              title={hindi ? 'WhatsApp पर संदेश भेजें' : 'Chat with us on WhatsApp'}
               className="flex h-10 w-10 items-center justify-center rounded-full border border-[#176B45]/15 bg-[#F1F7F2] text-[#176B45] transition-colors hover:bg-[#E6F1E9]"
               style={{ color: '#176B45' }}
             >

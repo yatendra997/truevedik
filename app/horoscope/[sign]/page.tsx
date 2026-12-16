@@ -20,11 +20,11 @@ export function generateStaticParams() {
 export async function generateMetadata({ params }: Props): Promise<Metadata> {
   const { sign: slug } = await params
   const sign = getSign(slug)
-  if (!sign) return { title: 'Horoscope not found | TrueVedik' }
+  if (!sign) return { title: 'Horoscope not found | TrueVedic' }
 
   return {
-    title: `${sign.en} Horoscope | TrueVedik`,
-    description: `Read the latest general ${sign.en} sun-sign horoscope and daily reflection on TrueVedik.`,
+    title: `${sign.en} Horoscope | TrueVedic`,
+    description: `Read the latest general ${sign.en} sun-sign horoscope and daily reflection on TrueVedic.`,
   }
 }
 

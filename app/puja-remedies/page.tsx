@@ -9,7 +9,7 @@ import { BreadcrumbJsonLd, FAQSection, ServiceJsonLd } from '@/components/seo/St
 import { BookOpen, Flower2, Flame, Orbit, ShieldCheck, Sparkles } from 'lucide-react'
 
 export const metadata: Metadata = {
-  title: 'Vedic Puja & Traditional Remedies | TrueVedik',
+  title: 'Vedic Puja & Traditional Remedies | TrueVedic',
   description:
     'Learn about traditional Vedic puja, havan, and yantra practices. Ask what each ritual includes and decide whether it is right for you.',
   alternates: {
@@ -79,6 +79,7 @@ function PageHero() {
                 src="/service-puja.jpg"
                 alt="Traditional puja and havan ceremony with offerings"
                 fill
+                sizes="(max-width: 1024px) 100vw, 42vw"
                 className="object-cover"
               />
               <div
@@ -222,6 +223,7 @@ function YantrasAndKavach() {
               src="https://images.unsplash.com/photo-1544367567-0f2fcb009e0b?w=800&q=80"
               alt="Sacred spiritual meditation and Vedic energy"
               fill
+              sizes="(max-width: 1024px) 100vw, 50vw"
               className="object-cover"
             />
             <div className="absolute inset-0" style={{ background: 'linear-gradient(to top, rgba(30,18,8,0.75) 0%, transparent 60%)' }} />

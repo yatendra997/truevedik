@@ -9,7 +9,7 @@ import { absoluteSiteUrl } from '@/lib/constants/site'
 import { BreadcrumbJsonLd, FAQSection, ServiceJsonLd } from '@/components/seo/StructuredData'
 
 export const metadata: Metadata = {
-  title: 'Sacred Gemstones & Rudraksha Guidance | TrueVedik',
+  title: 'Sacred Gemstones & Rudraksha Guidance | TrueVedic',
   description:
     'Learn how gemstones and Rudraksha are used in Vedic astrology, what to ask about sourcing and testing, and how traditional associations are discussed in a birth chart.',
   alternates: {

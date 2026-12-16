@@ -13,7 +13,7 @@ export function YouTubeSection() {
         <div>
           <p style={{ color: '#805900', fontSize: '.7rem', letterSpacing: '.14em', textTransform: 'uppercase' }}>Watch and learn</p>
           <h2 id="youtube-heading" className="mt-2" style={{ fontFamily: 'var(--font-display), Georgia, serif', fontSize: 'clamp(2rem, 4vw, 2.8rem)', fontWeight: 500 }}>Clear conversations about Vedic traditions</h2>
-          <p className="mt-3 max-w-xl" style={{ color: '#514536', lineHeight: 1.8 }}>Explore short videos from TrueVedik. Astrology is a traditional belief practice, and videos are for general information rather than personal or professional advice.</p>
+          <p className="mt-3 max-w-xl" style={{ color: '#514536', lineHeight: 1.8 }}>Explore short videos from TrueVedic. Astrology is a traditional belief practice, and videos are for general information rather than personal or professional advice.</p>
           <Link href={channelUrl} target="_blank" rel="noopener noreferrer" className="mt-5 inline-flex rounded-md px-5 py-3 text-sm font-semibold" style={{ color: '#fff', background: '#8A311F', textDecoration: 'none' }}>Visit our YouTube channel</Link>
         </div>
         {validVideoId && (
@@ -21,7 +21,7 @@ export function YouTubeSection() {
             href={`https://www.youtube.com/watch?v=${validVideoId}`}
             target="_blank"
             rel="noopener noreferrer"
-            aria-label="Watch the latest TrueVedik video on YouTube"
+            aria-label="Watch the latest TrueVedic video on YouTube"
             className="relative flex items-center justify-center overflow-hidden rounded-xl"
             style={{
               aspectRatio: '16/9',

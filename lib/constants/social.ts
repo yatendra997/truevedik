@@ -1,5 +1,7 @@
 import { getWhatsAppUrl } from './whatsapp'
 
+const DEFAULT_INSTAGRAM_URL = 'https://www.instagram.com/mytruevedic/'
+
 function configuredSocialUrl(value: string | undefined) {
   if (!value?.trim()) return null
   try {
@@ -12,7 +14,7 @@ function configuredSocialUrl(value: string | undefined) {
 
 export const SOCIAL_LINKS = {
   whatsapp: getWhatsAppUrl() ?? '/consultation',
-  instagram: configuredSocialUrl(process.env.NEXT_PUBLIC_INSTAGRAM_URL),
+  instagram: configuredSocialUrl(process.env.NEXT_PUBLIC_INSTAGRAM_URL) ?? DEFAULT_INSTAGRAM_URL,
   facebook: configuredSocialUrl(process.env.NEXT_PUBLIC_FACEBOOK_URL),
   youtube: configuredSocialUrl(process.env.NEXT_PUBLIC_YOUTUBE_URL),
 } as const

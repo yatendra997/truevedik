@@ -6,6 +6,7 @@ type BookingRequest = {
   name?: unknown
   phone?: unknown
   email?: unknown
+  country?: unknown
   dateOfBirth?: unknown
   timeOfBirth?: unknown
   placeOfBirth?: unknown
@@ -76,6 +77,7 @@ export async function POST(request: Request) {
     name: cleanText(input.name, 120),
     phone: cleanText(input.phone, 40),
     email: cleanText(input.email, 254),
+    country: cleanText(input.country, 80),
     dateOfBirth: cleanText(input.dateOfBirth, 10),
     timeOfBirth: cleanText(input.timeOfBirth, 5),
     placeOfBirth: cleanText(input.placeOfBirth, 120),
@@ -90,6 +92,9 @@ export async function POST(request: Request) {
   }
   if (booking.email && !/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(booking.email)) {
     return Response.json({ error: 'Enter a valid email address or leave it blank.' }, { status: 400 })
+  }
+  if (!booking.country || booking.country.length < 2) {
+    return Response.json({ error: 'Please select your current country of residence.' }, { status: 400 })
   }
   if (!booking.timezone || !['WhatsApp', 'Phone', 'Video'].includes(booking.mode)) {
     return Response.json({ error: 'Choose a time zone and a consultation mode.' }, { status: 400 })
@@ -130,6 +135,7 @@ export async function POST(request: Request) {
     'Name': booking.name,
     'Phone / WhatsApp': booking.phone,
     'Email': booking.email || 'Not provided',
+    'Current Country of Residence': booking.country,
     'Service Requested': booking.service || 'General Consultation',
     'Preferred Mode': booking.mode,
     'Date of Birth': booking.dateOfBirth || 'Not provided',
@@ -186,6 +192,44 @@ export async function POST(request: Request) {
   } catch (err) {
     console.error('Email sending failed:', err)
     return Response.json({ error: 'We could not send your request just now. Please try again or contact us on WhatsApp.' }, { status: 502 })
+  }
+
+  // ── Google Sheets Lead Sync (Apps Script Webhook) ──────────
+  const sheetsWebhookUrl = process.env.GOOGLE_SHEETS_WEBHOOK_URL?.trim()
+  if (sheetsWebhookUrl) {
+    try {
+      const sheetResponse = await fetch(sheetsWebhookUrl, {
+        method: 'POST',
+        headers: { 'Content-Type': 'application/json' },
+        signal: AbortSignal.timeout(8000),
+        body: JSON.stringify({
+          secret: process.env.GOOGLE_SHEETS_SECRET?.trim() || '',
+          submittedAt,
+          name: booking.name,
+          phone: booking.phone,
+          email: booking.email || '',
+          country: booking.country,
+          service: booking.service || 'General Consultation',
+          mode: booking.mode,
+          dateOfBirth: booking.dateOfBirth || '',
+          timeOfBirth: booking.timeOfBirth || '',
+          placeOfBirth: booking.placeOfBirth || '',
+          timezone: booking.timezone,
+          question: booking.question || '',
+        }),
+      })
+      if (!sheetResponse.ok) {
+        console.error('Google Sheets webhook returned status:', sheetResponse.status)
+      } else {
+        const sheetResult = (await sheetResponse.json().catch(() => null)) as { ok?: boolean; error?: string } | null
+        if (sheetResult && sheetResult.ok === false) {
+          console.error('Google Sheets webhook rejected lead:', sheetResult.error ?? 'Unknown error')
+        }
+      }
+    } catch (err) {
+      // Do not fail the booking response after the email alert has already succeeded.
+      console.error('Google Sheets webhook failed:', err)
+    }
   }
 
   return Response.json({ ok: true })

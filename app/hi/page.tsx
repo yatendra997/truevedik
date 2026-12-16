@@ -4,10 +4,10 @@ import Image from 'next/image'
 import { absoluteSiteUrl } from '@/lib/constants/site'
 
 export const metadata: Metadata = {
-  title: 'वैदिक ज्योतिष परामर्श | TrueVedik',
+  title: 'वैदिक ज्योतिष परामर्श | TrueVedic',
   description: 'आचार्य वेद प्रकाश के साथ वैदिक ज्योतिष परामर्श। कुंडली, रिश्तों, काम और घर से जुड़े सवालों पर सरल बातचीत।',
   alternates: { canonical: absoluteSiteUrl('/hi'), languages: { en: absoluteSiteUrl('/'), hi: absoluteSiteUrl('/hi') } },
-  openGraph: { locale: 'hi_IN', title: 'TrueVedik | वैदिक ज्योतिष परामर्श', description: 'कुंडली और जीवन के सवालों पर सहज, व्यक्तिगत बातचीत।', url: absoluteSiteUrl('/hi') },
+  openGraph: { locale: 'hi_IN', title: 'TrueVedic | वैदिक ज्योतिष परामर्श', description: 'कुंडली और जीवन के सवालों पर सहज, व्यक्तिगत बातचीत।', url: absoluteSiteUrl('/hi') },
 }
 
 const links = [
@@ -25,7 +25,7 @@ export default function HindiPage() {
     <main lang="hi" className="min-h-screen" style={{ background: '#FFFDF8', color: '#1E1208' }}>
       <section className="grid grid-cols-1 lg:grid-cols-2 items-center gap-8" style={{ padding: 'clamp(3rem, 7vw, 6rem) clamp(1.5rem, 6vw, 5rem)', background: '#F5F0E6' }}>
         <div className="mx-auto" style={{ maxWidth: 680 }}>
-          <p className="text-sm" style={{ color: '#805900' }}>TrueVedik · आचार्य वेद प्रकाश</p>
+          <p className="text-sm" style={{ color: '#805900' }}>TrueVedic · आचार्य वेद प्रकाश</p>
           <h1 className="mt-3" style={{ fontFamily: 'var(--font-display), Georgia, serif', fontSize: 'clamp(2.5rem, 6vw, 4rem)', lineHeight: 1.15, fontWeight: 500 }}>वैदिक ज्योतिष पर सरल और व्यक्तिगत बातचीत</h1>
           <p className="mt-5" style={{ color: '#514536', lineHeight: 1.9 }}>आचार्य वेद प्रकाश को वैदिक ज्योतिष के क्षेत्र में 12 साल से अधिक का अनुभव है। कुंडली, रिश्तों, काम या घर से जुड़े सवालों पर अपनी परिस्थिति के अनुसार बात करें। कोई भी उपाय आपकी पसंद है, और किसी नतीजे की गारंटी नहीं दी जाती।</p>
           <Link href="/hi/consultation" className="mt-6 inline-flex rounded-md px-6 py-3 text-sm font-semibold" style={{ background: '#9A4B0A', color: 'white', textDecoration: 'none' }}>परामर्श के बारे में जानें</Link>

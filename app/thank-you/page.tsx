@@ -3,7 +3,7 @@ import Link from 'next/link'
 
 export const metadata: Metadata = {
   title: 'Request sent',
-  description: 'Your consultation request has been sent to TrueVedik.',
+  description: 'Your consultation request has been sent to TrueVedic.',
   robots: { index: false, follow: false },
 }
 

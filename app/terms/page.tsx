@@ -4,9 +4,9 @@ import { SectionLabel, GoldRule } from '@/components/ui/SectionLabel'
 import { absoluteSiteUrl } from '@/lib/constants/site'
 
 export const metadata: Metadata = {
-  title: 'Terms of Service | TrueVedik',
+  title: 'Terms of Service | TrueVedic',
   description:
-    'Terms of service and consultation guidelines for TrueVedik astrology guidance and Vedic advisory sessions.',
+    'Terms of service and consultation guidelines for TrueVedic astrology guidance and Vedic advisory sessions.',
   alternates: {
     canonical: absoluteSiteUrl('/terms'),
   },
@@ -16,7 +16,7 @@ const sections = [
   {
     number: '01',
     title: 'Scope of Astrological Advisory',
-    body: `TrueVedik provides astrological interpretations and Vedic guidance based on traditional Parashari, Jaimini, and Vastu principles through Acharya Ved Prakash.
+    body: `TrueVedic provides astrological interpretations and Vedic guidance based on traditional Parashari, Jaimini, and Vastu principles through Acharya Ved Prakash.
 
 Astrology is an advisory discipline designed to provide perspective, self-awareness, and supportive spiritual remedies. It does not replace licensed medical diagnosis, legal counsel, or certified financial advisory.`,
   },
@@ -69,7 +69,7 @@ export default function TermsPage() {
                 color: '#6B5B47',
               }}
             >
-              Last updated: {new Date().getFullYear()} · TrueVedik Advisory Guidelines
+              Last updated: {new Date().getFullYear()} · TrueVedic Advisory Guidelines
             </p>
           </AnimatedSection>
         </div>
