@@ -4,9 +4,9 @@ import { SectionLabel, GoldRule } from '@/components/ui/SectionLabel'
 import { absoluteSiteUrl } from '@/lib/constants/site'
 
 export const metadata: Metadata = {
-  title: 'Privacy Policy | TrueVedik',
+  title: 'Privacy Policy | TrueVedic',
   description:
-    'TrueVedik privacy policy explains how we handle client birth details and personal information.',
+    'TrueVedic privacy policy explains how we handle client birth details and personal information.',
   alternates: {
     canonical: absoluteSiteUrl('/privacy'),
   },
@@ -37,12 +37,12 @@ The form does not ask for payment card numbers or identity documents.`,
   {
     number: '04',
     title: 'Data Security & Storage',
-    body: `The website does not save booking requests in a database. A submitted request is sent by email through Resend to the configured booking inbox. Email providers and inbox settings may retain messages; contact us if you need to request deletion.`,
+    body: `Submitted consultation requests are sent by email to the configured booking inbox and may also be logged in our private consultation lead sheet for scheduling and follow-up. Email and spreadsheet providers retain records according to their settings; contact us if you need to request deletion.`,
   },
   {
     number: '05',
     title: 'Your Rights & Deletion Requests',
-    body: `You may ask us to delete a booking message by contacting TrueVedik through the contact page. We may need to retain information where required by law.`,
+    body: `You may ask us to delete a booking message by contacting TrueVedic through the contact page. We may need to retain information where required by law.`,
   },
 ] as const
 

@@ -41,7 +41,7 @@ export async function generateMetadata({ params }: { params: Promise<{ segments:
   if (!title) return {}
   return {
     title,
-    description: blog?.description ?? page?.description ?? 'TrueVedik पर वैदिक ज्योतिष और जीवन से जुड़े प्रश्नों के लिए सरल जानकारी।',
+    description: blog?.description ?? page?.description ?? 'TrueVedic पर वैदिक ज्योतिष और जीवन से जुड़े प्रश्नों के लिए सरल जानकारी।',
     alternates: { canonical: absoluteSiteUrl(`/hi${path}`) },
   }
 }
@@ -65,7 +65,7 @@ function PageHero({ page }: { page: HindiPageContent }) {
   return (
     <section className="grid grid-cols-1 items-center gap-8 lg:grid-cols-12" style={{ background: '#F5F0E6', padding: 'clamp(3rem, 7vw, 6rem) clamp(1.5rem, 5vw, 4rem)' }}>
       <div className={page.image ? 'lg:col-span-7' : 'mx-auto w-full max-w-4xl'}>
-        <p className="text-xs font-semibold uppercase tracking-[0.18em] text-[#805900]">TrueVedik · {page.eyebrow}</p>
+        <p className="text-xs font-semibold uppercase tracking-[0.18em] text-[#805900]">TrueVedic · {page.eyebrow}</p>
         <h1 className="mt-4 text-4xl font-medium leading-tight text-[#20160F] sm:text-5xl" style={{ fontFamily: 'var(--font-display), Georgia, serif' }}>{page.title}</h1>
         <p className="mt-5 max-w-3xl text-base leading-8 text-[#514536]">{page.description}</p>
         {page.ctaLabel && page.ctaHref && (
@@ -90,7 +90,7 @@ function HindiBlogIndex() {
     <main lang="hi" className="min-h-screen bg-[#FFFDF8] text-[#1E1208]">
       <section className="bg-[#F5F0E6] px-6 py-16 sm:px-10 sm:py-20">
         <div className="mx-auto max-w-5xl">
-          <p className="text-xs font-semibold uppercase tracking-[0.18em] text-[#805900]">TrueVedik · पठन सामग्री</p>
+          <p className="text-xs font-semibold uppercase tracking-[0.18em] text-[#805900]">TrueVedic · पठन सामग्री</p>
           <h1 className="mt-4 text-4xl font-medium leading-tight sm:text-5xl" style={{ fontFamily: 'var(--font-display), Georgia, serif' }}>ज्योतिष और वास्तु पर मार्गदर्शिकाएँ</h1>
           <p className="mt-5 max-w-3xl text-base leading-8 text-[#514536]">कुंडली, रिश्तों, काम, पूजा, रत्न और घर से जुड़े विषयों पर सरल जानकारी पढ़ें।</p>
         </div>
@@ -127,7 +127,7 @@ function HindiBlogArticle({ slug }: { slug: string }) {
     <main lang="hi" className="min-h-screen bg-[#FFFDF8] px-6 py-12 text-[#1E1208] sm:px-10">
       <article className="mx-auto max-w-4xl">
         <Link href="/hi/blog" className="text-sm font-semibold text-[#805900]">← सभी लेख</Link>
-        <p className="mt-8 text-xs font-semibold uppercase tracking-[0.16em] text-[#805900]">TrueVedik · मार्गदर्शिका</p>
+        <p className="mt-8 text-xs font-semibold uppercase tracking-[0.16em] text-[#805900]">TrueVedic · मार्गदर्शिका</p>
         <h1 className="mt-3 text-4xl font-medium leading-tight sm:text-5xl" style={{ fontFamily: 'var(--font-display), Georgia, serif' }}>{post.title}</h1>
         <p className="mt-5 text-base leading-8 text-[#514536]">{post.description}</p>
         <div className="relative mt-8 h-64 overflow-hidden rounded-2xl sm:h-[26rem]">
@@ -158,7 +158,7 @@ function HindiHoroscopePage({ slug }: { slug: string }) {
   return (
     <main lang="hi" className="min-h-screen bg-[#FFFDF8] px-6 py-16 text-[#1E1208] sm:px-10">
       <div className="mx-auto max-w-4xl">
-        <p className="text-xs font-semibold uppercase tracking-[0.18em] text-[#805900]">TrueVedik · दैनिक राशिफल</p>
+        <p className="text-xs font-semibold uppercase tracking-[0.18em] text-[#805900]">TrueVedic · दैनिक राशिफल</p>
         <h1 className="mt-4 text-4xl font-medium sm:text-5xl" style={{ fontFamily: 'var(--font-display), Georgia, serif' }}>{sign.hi} राशि</h1>
         <p className="mt-5 text-base leading-8 text-[#514536]">आज के संकेत को आत्मचिंतन के लिए सामान्य जानकारी की तरह पढ़ें। यह व्यक्तिगत कुंडली-पठन, निश्चित भविष्यवाणी या पेशेवर सलाह नहीं है।</p>
         <section className="mt-8 rounded-2xl border border-[#B8860B]/15 bg-white p-6 sm:p-8">

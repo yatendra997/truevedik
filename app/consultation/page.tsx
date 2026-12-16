@@ -8,7 +8,7 @@ import { absoluteSiteUrl } from '@/lib/constants/site'
 import { BreadcrumbJsonLd, ServiceJsonLd } from '@/components/seo/StructuredData'
 
 export const metadata: Metadata = {
-  title: 'Consultation with Acharya Ved Prakash | TrueVedik',
+  title: 'Consultation with Acharya Ved Prakash | TrueVedic',
   description: 'Book a private Vedic astrology consultation with Acharya Ved Prakash. Discuss your birth chart, relationships, career, or Vastu questions.',
   alternates: { canonical: absoluteSiteUrl('/consultation') },
 }
@@ -161,6 +161,7 @@ export default function ConsultationPage() {
                     src="/acharya-ved-prakash-study.webp"
                     alt="Acharya Ved Prakash in his study"
                     fill
+                    sizes="(max-width: 1024px) 100vw, 42vw"
                     className="object-cover object-top"
                   />
                   <div

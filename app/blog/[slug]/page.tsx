@@ -46,7 +46,7 @@ export default async function BlogArticlePage({ params }: { params: Promise<{ sl
     datePublished: post.publishedAt,
     dateModified: post.publishedAt,
     author: { '@type': 'Person', name: 'Acharya Ved Prakash', url: absoluteSiteUrl('/about') },
-    publisher: { '@type': 'Organization', name: 'TrueVedik', url: SITE_URL },
+    publisher: { '@type': 'Organization', name: 'TrueVedic', url: SITE_URL },
     mainEntityOfPage: absoluteSiteUrl(`/blog/${post.slug}`),
   }
 

@@ -4,6 +4,7 @@ import React, { useEffect, useRef, useState } from 'react'
 import { usePathname, useRouter } from 'next/navigation'
 import { X, CheckCircle, Sparkles } from 'lucide-react'
 import { SOCIAL_LINKS } from '@/lib/constants/social'
+import { POPULAR_COUNTRIES, OTHER_COUNTRIES } from '@/lib/constants/countries'
 import { isHindiPath } from '@/lib/i18n/routes'
 
 export default function ConsultationModal({ onClose }: { onClose: () => void }) {
@@ -18,6 +19,7 @@ export default function ConsultationModal({ onClose }: { onClose: () => void }) 
     fullName: '',
     phone: '',
     email: '',
+    country: '',
     dob: '',
     tob: '',
     pob: '',
@@ -78,6 +80,7 @@ export default function ConsultationModal({ onClose }: { onClose: () => void }) 
           name: formData.fullName,
           phone: formData.phone,
           email: formData.email,
+          country: formData.country,
           dateOfBirth: formData.dob,
           timeOfBirth: formData.tob,
           placeOfBirth: formData.pob,
@@ -292,6 +295,22 @@ export default function ConsultationModal({ onClose }: { onClose: () => void }) 
                     <label htmlFor="booking-email" className="block text-xs font-semibold mb-1" style={{ color: '#1E1208', fontFamily: 'var(--font-body)' }}>{hindi ? 'ईमेल (वैकल्पिक)' : 'Email (optional)'}</label>
                     <input id="booking-email" type="email" autoComplete="email" value={formData.email} onChange={(e) => setFormData({ ...formData, email: e.target.value })} className="w-full px-3 py-2.5 rounded-lg text-sm" style={{ background: '#FFFFFF', border: '1px solid rgba(30,18,8,0.15)', color: '#1E1208' }} />
                   </div>
+                  <div>
+                    <label htmlFor="booking-country" className="block text-xs font-semibold mb-1" style={{ color: '#1E1208', fontFamily: 'var(--font-body)' }}>{hindi ? 'वर्तमान निवास देश *' : 'Current Country of Residence *'}</label>
+                    <select id="booking-country" required autoComplete="country-name" value={formData.country} onChange={(e) => setFormData({ ...formData, country: e.target.value })} className="w-full px-3 py-2.5 rounded-lg text-sm" style={{ background: '#FFFFFF', border: '1px solid rgba(30,18,8,0.15)', color: formData.country ? '#1E1208' : '#6B5B47', outline: 'none' }}>
+                      <option value="" disabled>{hindi ? 'अपना देश चुनें' : 'Select your country'}</option>
+                      <optgroup label={hindi ? 'प्रमुख देश' : 'Common Regions'}>
+                        {POPULAR_COUNTRIES.map((country) => (
+                          <option key={country} value={country}>{country}</option>
+                        ))}
+                      </optgroup>
+                      <optgroup label={hindi ? 'अन्य सभी देश' : 'All Countries'}>
+                        {OTHER_COUNTRIES.map((country) => (
+                          <option key={country} value={country}>{country}</option>
+                        ))}
+                      </optgroup>
+                    </select>
+                  </div>
                 </div>
 
                 <div className="grid grid-cols-1 sm:grid-cols-3 gap-3">
@@ -430,7 +449,7 @@ export default function ConsultationModal({ onClose }: { onClose: () => void }) 
 
                 <label className="flex items-start gap-2 text-xs" style={{ color: '#514536', lineHeight: 1.6 }}>
                   <input type="checkbox" required checked={formData.consent} onChange={(e) => setFormData({ ...formData, consent: e.target.checked })} className="mt-1" />
-                  {hindi ? 'मैं सहमत हूँ कि TrueVedik मेरे परामर्श अनुरोध का जवाब देने के लिए इन विवरणों का उपयोग कर सकता है। कृपया ऐसी जानकारी न लिखें जिसे आप साझा नहीं करना चाहते।' : 'I agree that TrueVedik may use these details to respond to my consultation request. Please do not include information you do not want to share.'}
+                  {hindi ? 'मैं सहमत हूँ कि TrueVedic मेरे परामर्श अनुरोध का जवाब देने के लिए इन विवरणों का उपयोग कर सकता है। कृपया ऐसी जानकारी न लिखें जिसे आप साझा नहीं करना चाहते।' : 'I agree that TrueVedic may use these details to respond to my consultation request. Please do not include information you do not want to share.'}
                 </label>
                 {submitError && <p role="alert" className="text-sm" style={{ color: '#A33A2B' }}>{submitError}</p>}
 

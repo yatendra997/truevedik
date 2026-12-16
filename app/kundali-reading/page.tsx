@@ -9,7 +9,7 @@ import { absoluteSiteUrl } from '@/lib/constants/site'
 import { BreadcrumbJsonLd, FAQSection, ServiceJsonLd } from '@/components/seo/StructuredData'
 
 export const metadata: Metadata = {
-  title: 'Kundali Reading & Horoscope Analysis | TrueVedik',
+  title: 'Kundali Reading & Horoscope Analysis | TrueVedic',
   description:
     'Book a Vedic birth chart reading or Kundali matching consultation with Acharya Ved Prakash. Discuss questions about work, relationships, and important decisions.',
   alternates: {

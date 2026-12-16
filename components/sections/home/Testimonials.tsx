@@ -12,12 +12,12 @@ const testimonials = [
   {
     name: 'Priya Verma',
     service: 'Marriage Consultation',
-    quote: 'I consulted TrueVedik for marriage compatibility. The entire process was smooth, and the explanations were detailed and easy to follow. Really appreciate the professional approach.',
+    quote: 'I consulted TrueVedic for marriage compatibility. The entire process was smooth, and the explanations were detailed and easy to follow. Really appreciate the professional approach.',
   },
   {
     name: 'Amit Gupta',
     service: 'Career Guidance',
-    quote: 'I was looking for career guidance and decided to consult TrueVedik. Acharya Ji listened carefully and shared valuable insights based on my kundali. A very informative experience.',
+    quote: 'I was looking for career guidance and decided to consult TrueVedic. Acharya Ji listened carefully and shared valuable insights based on my kundali. A very informative experience.',
   },
   {
     name: 'Neha Singh',
@@ -27,7 +27,7 @@ const testimonials = [
   {
     name: 'Vikas Mishra',
     service: 'Puja & Remedies',
-    quote: 'I had a good experience with TrueVedik. The consultation was detailed, and everything was explained with patience. I appreciate the personal attention and traditional approach.',
+    quote: 'I had a good experience with TrueVedic. The consultation was detailed, and everything was explained with patience. I appreciate the personal attention and traditional approach.',
   },
 ]
 

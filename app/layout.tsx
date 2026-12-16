@@ -28,8 +28,8 @@ const manrope = Manrope({
 export const metadata: Metadata = {
   metadataBase: new URL(SITE_URL),
   title: {
-    default: 'TrueVedik — Vedic Astrology & Life Guidance | Acharya Ved Prakash',
-    template: '%s | TrueVedik',
+    default: 'TrueVedic — Vedic Astrology & Life Guidance | Acharya Ved Prakash',
+    template: '%s | TrueVedic',
   },
   description:
     'Book a personal Vedic astrology consultation with Acharya Ved Prakash. Get clear guidance on birth charts, relationships, career, traditional remedies, gemstones, and Vastu.',
@@ -49,8 +49,8 @@ export const metadata: Metadata = {
     'online astrologer India UAE USA UK Canada Australia',
   ],
   authors: [{ name: 'Acharya Ved Prakash' }],
-  creator: 'TrueVedik',
-  publisher: 'TrueVedik',
+  creator: 'TrueVedic',
+  publisher: 'TrueVedic',
   robots: {
     index: true,
     follow: true,
@@ -61,9 +61,9 @@ export const metadata: Metadata = {
   },
   openGraph: {
     type: 'website',
-    siteName: 'TrueVedik',
+    siteName: 'TrueVedic',
     locale: 'en_US',
-    title: 'TrueVedik | Vedic Astrology Consultations with Acharya Ved Prakash',
+    title: 'TrueVedic | Vedic Astrology Consultations with Acharya Ved Prakash',
     description: 'Clear, personal guidance for questions about career, relationships, family, and home.',
     url: absoluteSiteUrl('/'),
     images: [
@@ -75,7 +75,7 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: 'summary_large_image',
-    title: 'TrueVedik | Vedic Astrology Consultations',
+    title: 'TrueVedic | Vedic Astrology Consultations',
     description: 'Clear, personal guidance from Acharya Ved Prakash.',
     images: [absoluteSiteUrl('/acharya-ved-prakash-study.webp')],
   },

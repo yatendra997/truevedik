@@ -51,7 +51,7 @@ export function HeroBackgroundSlideshow() {
   const slide = SLIDES[activeSlide]
 
   return (
-    <div className="absolute inset-0" aria-label="Featured TrueVedik images">
+    <div className="absolute inset-0" aria-label="Featured TrueVedic images">
       <Image
         key={slide.src}
         src={slide.src}

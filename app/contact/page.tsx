@@ -3,8 +3,8 @@ import Link from 'next/link'
 import { absoluteSiteUrl } from '@/lib/constants/site'
 
 export const metadata: Metadata = {
-  title: 'Contact TrueVedik',
-  description: 'Contact TrueVedik about a consultation with Acharya Ved Prakash.',
+  title: 'Contact TrueVedic',
+  description: 'Contact TrueVedic about a consultation with Acharya Ved Prakash.',
   alternates: { canonical: absoluteSiteUrl('/contact') },
 }
 

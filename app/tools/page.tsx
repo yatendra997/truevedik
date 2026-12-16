@@ -56,7 +56,7 @@ export default function ToolsPage() {
         <article className="rounded-2xl p-7" style={{ background: '#231A12', color: '#FFFDF8' }}>
           <h3 style={{ fontFamily: 'var(--font-display), Georgia, serif', fontSize: '1.9rem', fontWeight: 500 }}>Panchang and muhurat questions</h3>
           <p className="mt-3 text-sm" style={{ color: '#E3D8C8', lineHeight: 1.8 }}>This site does not yet show verified Panchang or muhurat calculations. Contact us to ask whether we can discuss your question in a consultation.</p>
-          <Link href="/contact" className="mt-5 inline-flex rounded-md px-5 py-3 text-sm font-semibold" style={{ background: '#B8860B', color: '#fff', textDecoration: 'none' }}>Contact TrueVedik</Link>
+          <Link href="/contact" className="mt-5 inline-flex rounded-md px-5 py-3 text-sm font-semibold" style={{ background: '#B8860B', color: '#fff', textDecoration: 'none' }}>Contact TrueVedic</Link>
         </article>
         </div>
       </section>
